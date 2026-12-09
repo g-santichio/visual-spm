@@ -1,0 +1,34 @@
+{
+  "mode": "labspm",
+  "kicker": "Nota técnica",
+  "title": "Padrão de observabilidade dos serviços",
+  "subtitle": "Proposta para o próximo ciclo",
+  "author": "Bruno Lima",
+  "team": "LabSPM",
+  "date": "2026-12-09",
+  "classification": "internal",
+  "audience": "Time LabSPM",
+  "summary": { "label": "Proposta", "text": "adotar um padrão único de logs, métricas e alertas para todos os serviços mantidos pelo time." },
+  "sections": [
+    { "heading": "Resumo", "blocks": [
+      { "type": "p", "text": "Cada serviço do time registra logs e alertas de um jeito diferente. Isso atrasa o diagnóstico no plantão. A proposta é adotar um padrão único e aplicá-lo de forma gradual." },
+      { "type": "note", "text": "Conteúdo fictício, usado apenas para demonstrar o template." }
+    ] },
+    { "heading": "Situação atual", "blocks": [
+      { "type": "stats", "items": [
+        { "value": "14", "label": "serviços mantidos pelo time" },
+        { "value": "5", "label": "formatos diferentes de log" },
+        { "value": "3", "label": "ferramentas de alerta em uso" }
+      ] },
+      { "type": "bullets", "items": ["Quem está no plantão precisa conhecer o jeito de cada serviço.", "Alertas duplicados chegam por canais diferentes.", "Não existe um painel único de saúde dos serviços."] }
+    ] },
+    { "heading": "Proposta", "blocks": [
+      { "type": "table", "columns": ["Tema", "Padrão proposto", "Prazo"], "highlightColumn": 1, "rows": [
+        ["Logs", "Formato estruturado, com identificador de requisição", "Fevereiro"],
+        ["Métricas", "Quatro sinais básicos por serviço", "Março"],
+        ["Alertas", "Canal único, com responsável definido", "Março"]
+      ] },
+      { "type": "callout", "label": "Próximo passo", "text": "escolher dois serviços para o piloto na reunião de planejamento." }
+    ] }
+  ]
+}

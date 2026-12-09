@@ -1,0 +1,66 @@
+{
+  "mode": "labspm",
+  "title": "Retrospectiva do trimestre",
+  "subtitle": "O que entregamos, o que aprendemos e o que vem a seguir",
+  "author": "Bruno Lima",
+  "team": "LabSPM",
+  "date": "2026-12-09",
+  "classification": "internal",
+  "audience": "Time LabSPM",
+  "slides": [
+    { "type": "agenda", "items": ["Entregas do trimestre", "Números do time", "O que aprendemos", "Prioridades do próximo ciclo"] },
+    { "type": "section", "number": "01", "title": "Entregas do trimestre", "subtitle": "Três frentes concluídas, uma em andamento" },
+    {
+      "type": "cards",
+      "title": "Quatro frentes concentraram o esforço do time",
+      "cards": [
+        { "title": "Painel de ruptura", "text": "Primeira versão em produção, com atualização a cada hora para as lojas do piloto." },
+        { "title": "Pipeline de dados", "text": "Cargas noturnas migradas para o novo orquestrador, com alertas automáticos de falha." },
+        { "title": "API de preços", "text": "Contrato publicado e documentado. Dois sistemas internos já consomem o serviço." },
+        { "title": "Etiqueta eletrônica", "text": "Prova de conceito em andamento. Resultado previsto para o próximo ciclo." }
+      ],
+      "source": "Dados fictícios, usados apenas para demonstrar o template."
+    },
+    {
+      "type": "stat",
+      "title": "O ritmo de entrega melhorou ao longo do trimestre",
+      "stats": [
+        { "value": "27", "label": "entregas em produção no trimestre", "highlight": true },
+        { "value": "4 dias", "label": "de tempo médio entre o início e a publicação de uma mudança" },
+        { "value": "99,6%", "label": "de disponibilidade dos serviços mantidos pelo time" }
+      ],
+      "callout": { "label": "Destaque", "text": "nenhum incidente grave no período." },
+      "source": "Dados fictícios, usados apenas para demonstrar o template."
+    },
+    { "type": "section", "number": "02", "title": "O que aprendemos" },
+    {
+      "type": "comparison",
+      "title": "O que manter e o que mudar",
+      "left": { "label": "Mudar", "items": ["Revisões de código acumuladas no fim da semana", "Demandas chegando por canais diferentes", "Documentação escrita só depois da entrega"] },
+      "right": { "label": "Manter", "items": ["Demonstração quinzenal para as áreas de negócio", "Plantão rotativo com passagem de turno registrada", "Publicações pequenas e frequentes"] }
+    },
+    {
+      "type": "table",
+      "title": "Prioridades do próximo ciclo",
+      "columns": ["Frente", "Objetivo", "Responsável", "Prazo"],
+      "rows": [
+        ["Painel de ruptura", "Expandir para todas as lojas", "Squad Dados", "Fevereiro"],
+        ["Etiqueta eletrônica", "Concluir a prova de conceito", "Squad Loja", "Março"],
+        ["API de preços", "Integrar o e-commerce", "Squad Plataforma", "Março"],
+        ["Observabilidade", "Padronizar alertas e painéis", "Todos", "Contínuo"]
+      ],
+      "highlightColumn": 3
+    },
+    {
+      "type": "flow",
+      "title": "Como uma demanda vai entrar no time a partir de agora",
+      "steps": [
+        { "title": "Pedido", "text": "A área abre a demanda no formulário único." },
+        { "title": "Triagem", "text": "O time avalia impacto e esforço toda segunda-feira.", "highlight": true },
+        { "title": "Fila", "text": "A demanda entra na fila priorizada do ciclo." },
+        { "title": "Entrega", "text": "Publicação e demonstração para a área." }
+      ]
+    },
+    { "type": "closing", "title": "Bora para o próximo ciclo", "message": "Dúvidas e sugestões: tragam para a reunião de planejamento.", "contact": "labspm@exemplo.com.br" }
+  ]
+}

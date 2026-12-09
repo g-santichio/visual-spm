@@ -1,0 +1,7 @@
+{
+  "name": "spm-brand",
+  "version": "1.0.0",
+  "description": "Builds presentations and reports in the Supermercados Pague Menos, LabSPM or hybrid visual identity, and reviews existing decks against the brand guides. Internal use.",
+  "author": { "name": "LabSPM, Supermercados Pague Menos" },
+  "keywords": ["branding", "presentation", "pptx", "design-tokens", "pague-menos", "labspm"]
+}

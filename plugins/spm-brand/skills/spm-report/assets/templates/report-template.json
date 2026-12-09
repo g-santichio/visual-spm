@@ -1,0 +1,126 @@
+{
+  "kicker": "Tipo do documento",
+  "title": "Título do relatório",
+  "subtitle": "Subtítulo: o assunto em uma linha",
+  "author": "Nome Completo do Autor",
+  "team": "Área ou time",
+  "date": "2026-12-09",
+  "classification": "internal",
+  "audience": "Público do documento",
+  "summary": {
+    "label": "Decisão pedida",
+    "text": "escreva aqui a decisão ou a conclusão principal do documento."
+  },
+  "sections": [
+    {
+      "heading": "Resumo executivo",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Recomendação:** escreva a recomendação em uma frase."
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "**Primeiro ponto.** Explique em uma ou duas frases.",
+            "**Segundo ponto.** Explique em uma ou duas frases.",
+            "**Terceiro ponto.** Explique em uma ou duas frases."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Contexto",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Explique como a questão surgiu e por que ela importa agora."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Primeiro fato relevante.",
+            "Segundo fato relevante.",
+            "Terceiro fato relevante."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Evidências",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "00%",
+              "label": "o que este número mede"
+            },
+            {
+              "value": "000",
+              "label": "o que este número mede"
+            },
+            {
+              "value": "R$ 0 mi",
+              "label": "o que este número mede"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Comparativo"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Situação atual",
+            "Proposta"
+          ],
+          "highlightColumn": 2,
+          "rows": [
+            [
+              "Primeiro item",
+              "Valor",
+              "Valor"
+            ],
+            [
+              "Segundo item",
+              "Valor",
+              "Valor"
+            ]
+          ],
+          "caption": "Indique a fonte dos dados."
+        },
+        {
+          "type": "callout",
+          "label": "Leitura",
+          "text": "diga o que o leitor deve concluir da tabela."
+        }
+      ]
+    },
+    {
+      "heading": "Plano e riscos",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Primeira ação, responsável e prazo.",
+            "Segunda ação, responsável e prazo."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Riscos e mitigação"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "**Primeiro risco:** como será tratado.",
+            "**Segundo risco:** como será tratado."
+          ]
+        }
+      ]
+    }
+  ]
+}

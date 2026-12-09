@@ -1,0 +1,44 @@
+{
+  "mode": "partner",
+  "title": "Proposta de parceria comercial 2027",
+  "subtitle": "Linha de bebidas naturais",
+  "author": "Daniel Rocha",
+  "team": "Gerência de Contas",
+  "date": "2026-12-09",
+  "classification": "confidential",
+  "partner": { "name": "Fornecedor Exemplo Ltda.", "primaryColor": "#0B5FA5" },
+  "slides": [
+    { "type": "agenda", "items": ["Quem somos", "Proposta para 2027", "Condições comerciais", "Próximos passos"] },
+    {
+      "type": "cards",
+      "title": "Três motivos para ampliar a parceria",
+      "cards": [
+        { "title": "Categoria em crescimento", "text": "A procura por bebidas naturais cresce entre os clientes de supermercado." },
+        { "title": "Abastecimento regional", "text": "Nossa fábrica atende o interior de São Paulo com entregas semanais." },
+        { "title": "Apoio no ponto de venda", "text": "Oferecemos material de exposição e promotores nas lojas participantes." }
+      ],
+      "source": "Dados fictícios, usados apenas para demonstrar o template."
+    },
+    {
+      "type": "table",
+      "title": "Proposta de sortimento para o Pague Menos",
+      "columns": ["Produto", "Embalagem", "Entrega", "Ação de lançamento"],
+      "rows": [
+        ["Suco integral de laranja", "1 litro", "Semanal", "Degustação em loja"],
+        ["Suco integral de uva", "1 litro", "Semanal", "Degustação em loja"],
+        ["Água de coco", "330 ml", "Quinzenal", "Ponto extra"]
+      ]
+    },
+    {
+      "type": "flow",
+      "title": "Próximos passos",
+      "steps": [
+        { "title": "Análise", "text": "Avaliação da proposta pela equipe comercial." },
+        { "title": "Negociação", "text": "Definição de sortimento e condições." },
+        { "title": "Cadastro", "text": "Cadastro dos itens e do calendário." },
+        { "title": "Lançamento", "text": "Início das entregas e das ações em loja.", "highlight": true }
+      ]
+    },
+    { "type": "closing", "title": "Obrigado", "message": "Ficamos à disposição da equipe do Supermercados Pague Menos para detalhar a proposta.", "contact": "daniel.rocha@fornecedorexemplo.com.br" }
+  ]
+}

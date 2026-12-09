@@ -1,0 +1,15 @@
+{
+  "lang": "pt-BR",
+  "agenda": "Agenda",
+  "sources": "Fontes",
+  "thanks": "Obrigado",
+  "author": "Autor",
+  "date": "Data",
+  "summary": "Sumário",
+  "classification": {
+    "public": "Público",
+    "internal": "Uso interno",
+    "confidential": "Confidencial",
+    "restricted": "Restrito"
+  }
+}

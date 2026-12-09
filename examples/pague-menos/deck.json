@@ -1,0 +1,95 @@
+{
+  "mode": "pague-menos",
+  "title": "Programa Loja Sem Desperdício",
+  "subtitle": "Resultados do piloto e proposta de expansão",
+  "author": "Ana Souza",
+  "team": "Operações de Loja",
+  "date": "2026-12-09",
+  "classification": "internal",
+  "audience": "Diretoria",
+  "slides": [
+    { "type": "agenda", "items": ["Por que agir agora", "O que o piloto mostrou", "Como funciona na loja", "Plano de expansão", "Decisão pedida"] },
+    {
+      "type": "cards",
+      "title": "Recomendação: expandir o programa para toda a rede em 2027",
+      "lead": "O piloto reduziu a perda de perecíveis sem aumentar a carga de trabalho da loja.",
+      "cards": [
+        { "title": "O problema é conhecido", "text": "Frutas, legumes e padaria concentram a maior parte da perda. Hoje a remarcação de preço depende da percepção de cada encarregado." },
+        { "title": "O piloto funcionou", "text": "Quatro lojas testaram a remarcação guiada por validade durante doze semanas, com queda consistente da perda." },
+        { "title": "A expansão é simples", "text": "O processo usa o coletor que a loja já tem. A implantação por loja leva duas semanas, incluindo o treinamento." }
+      ],
+      "callout": { "label": "Decisão pedida", "text": "aprovar a expansão em três ondas, começando em fevereiro de 2027." },
+      "source": "Dados fictícios, usados apenas para demonstrar o template."
+    },
+    { "type": "section", "number": "01", "title": "O que o piloto mostrou", "subtitle": "Doze semanas em quatro lojas" },
+    {
+      "type": "stat",
+      "title": "Três números resumem o resultado do piloto",
+      "stats": [
+        { "value": "-18%", "label": "de perda em perecíveis nas lojas do piloto, em comparação com o mesmo período do ano anterior", "highlight": true },
+        { "value": "4 lojas", "label": "participaram do teste, de portes e cidades diferentes" },
+        { "value": "12 sem.", "label": "de operação contínua, sem interrupção do processo" }
+      ],
+      "source": "Dados fictícios, usados apenas para demonstrar o template."
+    },
+    {
+      "type": "table",
+      "title": "A queda aconteceu nas três categorias acompanhadas",
+      "columns": ["Categoria", "Antes do piloto", "Durante o piloto", "Variação"],
+      "rows": [
+        ["Frutas e legumes", "6,1% de perda", "4,9% de perda", "-1,2 p.p."],
+        ["Padaria", "8,4% de perda", "6,8% de perda", "-1,6 p.p."],
+        ["Frios e laticínios", "3,2% de perda", "2,7% de perda", "-0,5 p.p."]
+      ],
+      "highlightColumn": 3,
+      "callout": { "label": "Leitura", "text": "a padaria teve o maior ganho, porque a remarcação passou a acontecer no mesmo dia." },
+      "source": "Dados fictícios, usados apenas para demonstrar o template."
+    },
+    {
+      "type": "comparison",
+      "title": "O que muda na rotina da loja",
+      "left": { "label": "Antes", "items": ["Remarcação decidida pela percepção do encarregado", "Conferência de validade em planilha", "Perda conhecida só no fechamento do mês"] },
+      "right": { "label": "Com o programa", "items": ["Lista diária de itens a remarcar, por validade", "Conferência direto no coletor", "Perda acompanhada toda semana, por seção"] }
+    },
+    { "type": "section", "number": "02", "title": "Como funciona na loja" },
+    {
+      "type": "flow",
+      "title": "O processo cabe em quatro passos diários",
+      "steps": [
+        { "title": "Leitura", "text": "O repositor lê a validade dos itens da seção no coletor." },
+        { "title": "Lista", "text": "O sistema gera a lista de remarcação do dia." },
+        { "title": "Remarcação", "text": "A etiqueta de preço reduzido é impressa e aplicada.", "highlight": true },
+        { "title": "Acompanhamento", "text": "O gerente vê a perda da semana por seção." }
+      ],
+      "note": "Tempo médio do processo por seção: cerca de vinte minutos por dia."
+    },
+    {
+      "type": "quote",
+      "title": "A loja percebeu a diferença na primeira semana",
+      "quote": "Agora a gente sabe o que remarcar antes de abrir a loja.",
+      "attribution": "Relato de um gerente de loja participante do piloto (exemplo fictício).",
+      "points": [
+        { "title": "Menos improviso", "text": "A decisão deixa de depender de quem está no turno." },
+        { "title": "Menos retrabalho", "text": "A conferência em planilha foi eliminada." },
+        { "title": "Mais venda", "text": "O item remarcado no dia certo ainda é vendido." }
+      ]
+    },
+    {
+      "type": "two-column",
+      "title": "Plano de expansão em três ondas",
+      "left": { "heading": "Cronograma", "bullets": ["**Onda 1 (fev a abr):** dez lojas de maior volume", "**Onda 2 (mai a jul):** doze lojas", "**Onda 3 (ago a out):** lojas restantes"] },
+      "right": { "heading": "O que é necessário", "bullets": ["Um multiplicador por regional", "Duas semanas de implantação por loja", "Acompanhamento semanal pelo comitê de operações"] }
+    },
+    {
+      "type": "content",
+      "title": "Riscos e como vamos tratá-los",
+      "lead": "Os riscos são operacionais e têm mitigação conhecida.",
+      "bullets": [
+        "**Adesão da loja:** treinamento presencial e acompanhamento nas quatro primeiras semanas.",
+        "**Qualidade do cadastro:** revisão das validades de cadastro antes de cada onda.",
+        "**Disponibilidade de coletores:** levantamento por loja antes do início da implantação."
+      ]
+    },
+    { "type": "closing", "title": "Obrigada", "message": "Decisão pedida: aprovar a expansão do programa em três ondas, a partir de fevereiro de 2027.", "contact": "ana.souza@exemplo.com.br" }
+  ]
+}

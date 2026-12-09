@@ -1,0 +1,11 @@
+{
+  "name": "visual-spm-builders",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deck and report builders for the visual-spm brand plugins.",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}

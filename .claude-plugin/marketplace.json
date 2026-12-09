@@ -1,0 +1,24 @@
+{
+  "name": "visual-spm",
+  "owner": { "name": "LabSPM, Supermercados Pague Menos" },
+  "metadata": {
+    "description": "Brand plugins for Supermercados Pague Menos and LabSPM: presentations and reports in the correct visual identity.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "spm-brand",
+      "source": "./plugins/spm-brand",
+      "description": "Internal. Builds presentations and reports in the Pague Menos, LabSPM or hybrid identity, and reviews existing decks against the brand guides.",
+      "version": "1.0.0",
+      "category": "design"
+    },
+    {
+      "name": "spm-partner-brand",
+      "source": "./plugins/spm-partner-brand",
+      "description": "For suppliers and partners. Applies the Supermercados Pague Menos co-branding rules to presentations made for the company.",
+      "version": "1.0.0",
+      "category": "design"
+    }
+  ]
+}

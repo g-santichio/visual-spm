@@ -1,0 +1,7 @@
+{
+  "name": "spm-partner-brand",
+  "version": "1.0.0",
+  "description": "For suppliers and partners of Supermercados Pague Menos. Builds and reviews presentations made for the company so that the Pague Menos brand is used correctly.",
+  "author": { "name": "Supermercados Pague Menos" },
+  "keywords": ["branding", "co-branding", "presentation", "pptx", "pague-menos", "supplier"]
+}

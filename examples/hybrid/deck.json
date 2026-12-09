@@ -1,0 +1,51 @@
+{
+  "mode": "hybrid",
+  "title": "Painel de ruptura de gôndola",
+  "subtitle": "Proposta de expansão para toda a rede",
+  "author": "Carla Mendes",
+  "team": "LabSPM",
+  "date": "2026-12-09",
+  "classification": "internal",
+  "audience": "Diretoria Comercial",
+  "slides": [
+    {
+      "type": "cards",
+      "title": "Recomendação: levar o painel de ruptura a todas as lojas",
+      "lead": "O piloto mostrou que a loja repõe mais rápido quando enxerga a ruptura no mesmo dia.",
+      "cards": [
+        { "title": "O que é", "text": "Um painel que cruza venda e estoque e aponta, a cada hora, os itens com sinal de falta na gôndola." },
+        { "title": "O que o piloto mostrou", "text": "As lojas participantes reduziram o tempo entre a falta e a reposição do item." },
+        { "title": "O que pedimos", "text": "Aprovação para expandir o painel e apoio das regionais na adoção." }
+      ],
+      "callout": { "label": "Decisão pedida", "text": "aprovar a expansão para toda a rede no primeiro trimestre de 2027." },
+      "source": "Dados fictícios, usados apenas para demonstrar o template."
+    },
+    {
+      "type": "stat",
+      "title": "Resultado do piloto em seis lojas",
+      "stats": [
+        { "value": "-22%", "label": "de itens em ruptura ao fim do dia nas lojas do piloto", "highlight": true },
+        { "value": "1 hora", "label": "de intervalo entre as atualizações do painel" },
+        { "value": "6 lojas", "label": "participantes, durante oito semanas" }
+      ],
+      "source": "Dados fictícios, usados apenas para demonstrar o template."
+    },
+    {
+      "type": "flow",
+      "title": "Como o painel funciona",
+      "steps": [
+        { "title": "Venda e estoque", "text": "Os dados do PDV e do estoque chegam a cada hora." },
+        { "title": "Sinal de ruptura", "text": "O modelo aponta itens que pararam de vender fora do padrão.", "highlight": true },
+        { "title": "Lista da loja", "text": "O encarregado recebe a lista por seção." },
+        { "title": "Reposição", "text": "A loja repõe e confirma no painel." }
+      ]
+    },
+    {
+      "type": "two-column",
+      "title": "O que cada área precisa fazer",
+      "left": { "heading": "LabSPM", "bullets": ["Publicar o painel para todas as lojas", "Treinar os multiplicadores regionais", "Acompanhar a qualidade dos dados"] },
+      "right": { "heading": "Operações e Comercial", "bullets": ["Indicar um responsável por regional", "Incluir a ruptura na rotina do gerente", "Revisar o sortimento dos itens recorrentes"] }
+    },
+    { "type": "closing", "title": "Obrigada", "message": "Decisão pedida: aprovar a expansão do painel para toda a rede no primeiro trimestre de 2027.", "contact": "labspm@exemplo.com.br" }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "mode": "pague-menos",
+  "kicker": "Relatório de apoio à decisão",
+  "title": "Programa Loja Sem Desperdício",
+  "subtitle": "Resultados do piloto e proposta de expansão",
+  "author": "Ana Souza",
+  "team": "Operações de Loja",
+  "date": "2026-12-09",
+  "classification": "internal",
+  "audience": "Diretoria",
+  "summary": { "label": "Decisão pedida", "text": "aprovar a expansão do programa para toda a rede em três ondas, a partir de fevereiro de 2027." },
+  "sections": [
+    {
+      "heading": "Resumo executivo",
+      "blocks": [
+        { "type": "p", "text": "**Recomendação:** expandir o programa Loja Sem Desperdício para todas as lojas da rede ao longo de 2027." },
+        { "type": "numbered", "items": [
+          "**O problema é conhecido.** Frutas, legumes e padaria concentram a maior parte da perda, e a remarcação de preço depende da percepção de cada encarregado.",
+          "**O piloto funcionou.** Quatro lojas testaram a remarcação guiada por validade durante doze semanas, com queda consistente da perda.",
+          "**A expansão é simples.** O processo usa o coletor que a loja já tem, e a implantação leva duas semanas por loja."
+        ] },
+        { "type": "note", "text": "Todos os números deste documento são fictícios e servem apenas para demonstrar o template." }
+      ]
+    },
+    {
+      "heading": "O que o piloto mostrou",
+      "blocks": [
+        { "type": "p", "text": "O piloto aconteceu em quatro lojas de portes e cidades diferentes, durante doze semanas seguidas." },
+        { "type": "stats", "items": [
+          { "value": "-18%", "label": "de perda em perecíveis nas lojas do piloto" },
+          { "value": "4 lojas", "label": "participantes do teste" },
+          { "value": "12 semanas", "label": "de operação contínua" }
+        ] },
+        { "type": "subheading", "text": "Resultado por categoria" },
+        { "type": "table", "columns": ["Categoria", "Antes do piloto", "Durante o piloto", "Variação"], "highlightColumn": 3, "rows": [
+          ["Frutas e legumes", "6,1% de perda", "4,9% de perda", "-1,2 p.p."],
+          ["Padaria", "8,4% de perda", "6,8% de perda", "-1,6 p.p."],
+          ["Frios e laticínios", "3,2% de perda", "2,7% de perda", "-0,5 p.p."]
+        ], "caption": "Perda sobre a venda da categoria. Dados fictícios." },
+        { "type": "callout", "label": "Leitura", "text": "a padaria teve o maior ganho, porque a remarcação passou a acontecer no mesmo dia." }
+      ]
+    },
+    {
+      "heading": "Como funciona na loja",
+      "blocks": [
+        { "type": "p", "text": "O processo cabe em quatro passos diários e leva cerca de vinte minutos por seção." },
+        { "type": "numbered", "items": [
+          "**Leitura:** o repositor lê a validade dos itens da seção no coletor.",
+          "**Lista:** o sistema gera a lista de remarcação do dia.",
+          "**Remarcação:** a etiqueta de preço reduzido é impressa e aplicada.",
+          "**Acompanhamento:** o gerente vê a perda da semana por seção."
+        ] }
+      ]
+    },
+    {
+      "heading": "Plano de expansão",
+      "blocks": [
+        { "type": "table", "columns": ["Onda", "Período", "Lojas"], "rows": [
+          ["Onda 1", "Fevereiro a abril", "Dez lojas de maior volume"],
+          ["Onda 2", "Maio a julho", "Doze lojas"],
+          ["Onda 3", "Agosto a outubro", "Lojas restantes"]
+        ] },
+        { "type": "subheading", "text": "Riscos e mitigação" },
+        { "type": "bullets", "items": [
+          "**Adesão da loja:** treinamento presencial e acompanhamento nas quatro primeiras semanas.",
+          "**Qualidade do cadastro:** revisão das validades de cadastro antes de cada onda.",
+          "**Disponibilidade de coletores:** levantamento por loja antes do início da implantação."
+        ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "partner",
+  "description": "An external company (supplier or partner) presenting to Supermercados Pague Menos. The partner keeps its own identity; Pague Menos appears only as the named audience.",
+  "brand": "partner-neutral",
+  "organization": "{partner.name}",
+  "footerOrg": "{partner.name}",
+  "safeFonts": true,
+  "requires": ["partner.name"],
+  "logos": {
+    "primary": "$partner",
+    "secondary": {
+      "onLight": "pague-menos/assets/logo/horizontal-color.png",
+      "onDark": "pague-menos/assets/logo/horizontal-white.png",
+      "onBrand": "pague-menos/assets/logo/horizontal-white.png"
+    }
+  },
+  "lockup": { "label": "Preparado para", "logoWidth": 2.3 },
+  "cover": { "surface": "page", "image": null },
+  "section": { "surface": "inverse", "image": null },
+  "closing": { "surface": "page" }
+}

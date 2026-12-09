@@ -1,0 +1,24 @@
+{
+  "id": "hybrid",
+  "description": "LabSPM presenting to Supermercados Pague Menos. Pague Menos look, with LabSPM credited as the author team.",
+  "brand": "pague-menos",
+  "organization": "Supermercados Pague Menos",
+  "footerOrg": "LabSPM",
+  "safeFonts": false,
+  "logos": {
+    "primary": {
+      "onLight": "pague-menos/assets/logo/horizontal-color.png",
+      "onDark": "pague-menos/assets/logo/horizontal-white.png",
+      "onBrand": "pague-menos/assets/logo/horizontal-white.png"
+    },
+    "secondary": {
+      "onLight": "labspm/assets/logo/horizontal-black.png",
+      "onDark": "labspm/assets/logo/horizontal-white.png",
+      "onBrand": "labspm/assets/logo/horizontal-white.png"
+    }
+  },
+  "lockup": { "label": "Desenvolvido por", "logoWidth": 1.7 },
+  "cover": { "surface": "inverse", "image": null },
+  "section": { "surface": "brand", "image": null },
+  "closing": { "surface": "inverse" }
+}

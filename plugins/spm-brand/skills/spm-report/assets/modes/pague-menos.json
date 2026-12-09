@@ -1,0 +1,20 @@
+{
+  "id": "pague-menos",
+  "description": "Supermercados Pague Menos speaking to its own people or to the outside world.",
+  "brand": "pague-menos",
+  "organization": "Supermercados Pague Menos",
+  "footerOrg": null,
+  "safeFonts": false,
+  "logos": {
+    "primary": {
+      "onLight": "pague-menos/assets/logo/horizontal-color.png",
+      "onDark": "pague-menos/assets/logo/horizontal-white.png",
+      "onBrand": "pague-menos/assets/logo/horizontal-white.png"
+    },
+    "secondary": null
+  },
+  "lockup": null,
+  "cover": { "surface": "inverse", "image": null },
+  "section": { "surface": "brand", "image": null },
+  "closing": { "surface": "inverse" }
+}

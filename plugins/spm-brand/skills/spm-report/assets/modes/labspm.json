@@ -1,0 +1,20 @@
+{
+  "id": "labspm",
+  "description": "LabSPM presenting to LabSPM: by the team, for the team.",
+  "brand": "labspm",
+  "organization": "LabSPM",
+  "footerOrg": null,
+  "safeFonts": false,
+  "logos": {
+    "primary": {
+      "onLight": "labspm/assets/logo/horizontal-orange.png",
+      "onDark": "labspm/assets/logo/horizontal-white.png",
+      "onBrand": "labspm/assets/logo/horizontal-yellow.png"
+    },
+    "secondary": null
+  },
+  "lockup": null,
+  "cover": { "surface": "brand", "image": "labspm/assets/backgrounds/cover-orange.png", "safeArea": { "top": 1.7, "bottom": 1.0 } },
+  "section": { "surface": "brand", "image": "labspm/assets/backgrounds/cover-orange.png" },
+  "closing": { "surface": "inverse" }
+}

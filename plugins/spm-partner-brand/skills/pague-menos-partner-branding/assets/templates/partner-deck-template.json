@@ -1,0 +1,138 @@
+{
+  "mode": "partner",
+  "title": "Título da apresentação",
+  "subtitle": "Subtítulo: o assunto em uma linha",
+  "author": "Nome Completo do Autor",
+  "team": "Área ou cargo",
+  "date": "2026-12-09",
+  "classification": "confidential",
+  "slides": [
+    {
+      "type": "agenda",
+      "items": [
+        "Primeiro tema",
+        "Segundo tema",
+        "Terceiro tema",
+        "Próximos passos"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Escreva aqui a recomendação ou a conclusão principal",
+      "lead": "Uma frase que resume a mensagem da apresentação.",
+      "cards": [
+        {
+          "title": "Primeiro argumento",
+          "text": "Explique em duas ou três linhas por que este ponto sustenta a conclusão."
+        },
+        {
+          "title": "Segundo argumento",
+          "text": "Explique em duas ou três linhas por que este ponto sustenta a conclusão."
+        },
+        {
+          "title": "Terceiro argumento",
+          "text": "Explique em duas ou três linhas por que este ponto sustenta a conclusão."
+        }
+      ],
+      "callout": {
+        "label": "Decisão pedida",
+        "text": "escreva aqui o que você precisa que o público decida ou faça."
+      }
+    },
+    {
+      "type": "content",
+      "title": "O título do slide é uma frase que diz a conclusão",
+      "lead": "Frase de abertura que dá o contexto do slide.",
+      "bullets": [
+        "**Ponto principal:** explicação curta.",
+        "**Segundo ponto:** explicação curta.",
+        "**Terceiro ponto:** explicação curta."
+      ],
+      "source": "indique de onde vêm os dados."
+    },
+    {
+      "type": "stat",
+      "title": "Os números que sustentam a mensagem",
+      "stats": [
+        {
+          "value": "00%",
+          "label": "o que este número mede e em que período",
+          "highlight": true
+        },
+        {
+          "value": "000",
+          "label": "o que este número mede e em que período"
+        },
+        {
+          "value": "R$ 0 mi",
+          "label": "o que este número mede e em que período"
+        }
+      ],
+      "source": "indique de onde vêm os dados."
+    },
+    {
+      "type": "table",
+      "title": "Uma tabela compara itens nas mesmas dimensões",
+      "columns": [
+        "Item",
+        "Situação atual",
+        "Proposta",
+        "Diferença"
+      ],
+      "rows": [
+        [
+          "Primeiro item",
+          "Valor",
+          "Valor",
+          "Valor"
+        ],
+        [
+          "Segundo item",
+          "Valor",
+          "Valor",
+          "Valor"
+        ],
+        [
+          "Terceiro item",
+          "Valor",
+          "Valor",
+          "Valor"
+        ]
+      ],
+      "highlightColumn": 2
+    },
+    {
+      "type": "flow",
+      "title": "Um processo em etapas, da esquerda para a direita",
+      "steps": [
+        {
+          "title": "Primeira etapa",
+          "text": "O que acontece nesta etapa."
+        },
+        {
+          "title": "Segunda etapa",
+          "text": "O que acontece nesta etapa."
+        },
+        {
+          "title": "Terceira etapa",
+          "text": "O que acontece nesta etapa.",
+          "highlight": true
+        },
+        {
+          "title": "Quarta etapa",
+          "text": "O que acontece nesta etapa."
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "title": "Obrigado",
+      "message": "Repita aqui a decisão pedida ou o próximo passo.",
+      "contact": "nome@empresa.com.br"
+    }
+  ],
+  "partner": {
+    "name": "Nome da Sua Empresa",
+    "primaryColor": "#2B2B2B"
+  }
+}
