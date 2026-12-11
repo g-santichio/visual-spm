@@ -1,51 +1,105 @@
 {
   "mode": "hybrid",
-  "title": "Painel de ruptura de gôndola",
-  "subtitle": "Proposta de expansão para toda a rede",
-  "author": "Carla Mendes",
+  "title": "Projeto Gôndola Falante",
+  "subtitle": "Exemplo fictício: a prateleira que avisa quando o biscoito acabou",
+  "author": "Ciclana Fictícia",
   "team": "LabSPM",
   "date": "2026-12-09",
   "classification": "internal",
-  "audience": "Diretoria Comercial",
+  "audience": "Diretoria de Assuntos Imaginários",
   "slides": [
     {
       "type": "cards",
-      "title": "Recomendação: levar o painel de ruptura a todas as lojas",
-      "lead": "O piloto mostrou que a loja repõe mais rápido quando enxerga a ruptura no mesmo dia.",
+      "title": "Recomendação: dar voz a todas as gôndolas da rede",
+      "lead": "No piloto, a prateleira avisou que o biscoito tinha acabado antes de o cliente reclamar.",
       "cards": [
-        { "title": "O que é", "text": "Um painel que cruza venda e estoque e aponta, a cada hora, os itens com sinal de falta na gôndola." },
-        { "title": "O que o piloto mostrou", "text": "As lojas participantes reduziram o tempo entre a falta e a reposição do item." },
-        { "title": "O que pedimos", "text": "Aprovação para expandir o painel e apoio das regionais na adoção." }
+        {
+          "title": "O que é",
+          "text": "Uma gôndola que fala. Quando o produto acaba, ela avisa em voz alta, com educação."
+        },
+        {
+          "title": "O que o piloto mostrou",
+          "text": "A reposição ficou mais rápida, principalmente porque ninguém aguentava a gôndola reclamando."
+        },
+        {
+          "title": "O que pedimos",
+          "text": "Aprovação para expandir o projeto e um botão de volume, por favor."
+        }
       ],
-      "callout": { "label": "Decisão pedida", "text": "aprovar a expansão para toda a rede no primeiro trimestre de 2027." },
-      "source": "Dados fictícios, usados apenas para demonstrar o template."
+      "callout": {
+        "label": "Decisão pedida",
+        "text": "aprovar a expansão e escolher a voz oficial da gôndola."
+      },
+      "source": "Exemplo fictício e de brincadeira. Nenhum dado é real."
     },
     {
       "type": "stat",
-      "title": "Resultado do piloto em seis lojas",
+      "title": "Resultado do piloto em seis gôndolas tagarelas",
       "stats": [
-        { "value": "-22%", "label": "de itens em ruptura ao fim do dia nas lojas do piloto", "highlight": true },
-        { "value": "1 hora", "label": "de intervalo entre as atualizações do painel" },
-        { "value": "6 lojas", "label": "participantes, durante oito semanas" }
+        {
+          "value": "-22%",
+          "label": "de prateleiras vazias em silêncio constrangedor",
+          "highlight": true
+        },
+        {
+          "value": "1 hora",
+          "label": "é o máximo que alguém aguenta ouvir a gôndola pedir biscoito"
+        },
+        {
+          "value": "6",
+          "label": "gôndolas falantes, sendo uma delas fofoqueira"
+        }
       ],
-      "source": "Dados fictícios, usados apenas para demonstrar o template."
+      "source": "Exemplo fictício e de brincadeira. Nenhum dado é real."
     },
     {
       "type": "flow",
-      "title": "Como o painel funciona",
+      "title": "Como a gôndola falante funciona",
       "steps": [
-        { "title": "Venda e estoque", "text": "Os dados do PDV e do estoque chegam a cada hora." },
-        { "title": "Sinal de ruptura", "text": "O modelo aponta itens que pararam de vender fora do padrão.", "highlight": true },
-        { "title": "Lista da loja", "text": "O encarregado recebe a lista por seção." },
-        { "title": "Reposição", "text": "A loja repõe e confirma no painel." }
+        {
+          "title": "Percepção",
+          "text": "A gôndola sente falta do pacote de biscoito."
+        },
+        {
+          "title": "Aviso",
+          "text": "Ela pigarreia e anuncia a falta para o corredor inteiro.",
+          "highlight": true
+        },
+        {
+          "title": "Reposição",
+          "text": "Alguém corre para repor, só para ela parar."
+        },
+        {
+          "title": "Agradecimento",
+          "text": "A gôndola diz obrigada e volta a dormir."
+        }
       ]
     },
     {
       "type": "two-column",
       "title": "O que cada área precisa fazer",
-      "left": { "heading": "LabSPM", "bullets": ["Publicar o painel para todas as lojas", "Treinar os multiplicadores regionais", "Acompanhar a qualidade dos dados"] },
-      "right": { "heading": "Operações e Comercial", "bullets": ["Indicar um responsável por regional", "Incluir a ruptura na rotina do gerente", "Revisar o sortimento dos itens recorrentes"] }
+      "left": {
+        "heading": "LabSPM",
+        "bullets": [
+          "Ensinar a gôndola a falar baixo",
+          "Impedir que ela comente o carrinho dos clientes",
+          "Criar o modo silencioso para o horário de pico"
+        ]
+      },
+      "right": {
+        "heading": "Lojas",
+        "bullets": [
+          "Repor o biscoito antes do primeiro aviso",
+          "Não discutir com a gôndola",
+          "Avisar se ela começar a cantar"
+        ]
+      }
     },
-    { "type": "closing", "title": "Obrigada", "message": "Decisão pedida: aprovar a expansão do painel para toda a rede no primeiro trimestre de 2027.", "contact": "labspm@exemplo.com.br" }
+    {
+      "type": "closing",
+      "title": "Obrigada",
+      "message": "Decisão pedida: aprovar a expansão e escolher a voz oficial da gôndola.",
+      "contact": "gondola.falante@exemplo.com.br"
+    }
   ]
 }

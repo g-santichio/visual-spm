@@ -1,34 +1,96 @@
 {
   "mode": "labspm",
-  "kicker": "Nota técnica",
-  "title": "Padrão de observabilidade dos serviços",
-  "subtitle": "Proposta para o próximo ciclo",
-  "author": "Bruno Lima",
-  "team": "LabSPM",
+  "kicker": "Nota técnica fictícia",
+  "title": "Padrão de preparo do café",
+  "subtitle": "Exemplo fictício: proposta para o próximo ciclo",
+  "author": "Beltrana de Exemplo",
+  "team": "Squad Cafeína",
   "date": "2026-12-09",
   "classification": "internal",
-  "audience": "Time LabSPM",
-  "summary": { "label": "Proposta", "text": "adotar um padrão único de logs, métricas e alertas para todos os serviços mantidos pelo time." },
+  "audience": "Time que bebe café",
+  "summary": {
+    "label": "Proposta",
+    "text": "adotar um padrão único de preparo, para que o café pare de variar entre chá fraco e piche."
+  },
   "sections": [
-    { "heading": "Resumo", "blocks": [
-      { "type": "p", "text": "Cada serviço do time registra logs e alertas de um jeito diferente. Isso atrasa o diagnóstico no plantão. A proposta é adotar um padrão único e aplicá-lo de forma gradual." },
-      { "type": "note", "text": "Conteúdo fictício, usado apenas para demonstrar o template." }
-    ] },
-    { "heading": "Situação atual", "blocks": [
-      { "type": "stats", "items": [
-        { "value": "14", "label": "serviços mantidos pelo time" },
-        { "value": "5", "label": "formatos diferentes de log" },
-        { "value": "3", "label": "ferramentas de alerta em uso" }
-      ] },
-      { "type": "bullets", "items": ["Quem está no plantão precisa conhecer o jeito de cada serviço.", "Alertas duplicados chegam por canais diferentes.", "Não existe um painel único de saúde dos serviços."] }
-    ] },
-    { "heading": "Proposta", "blocks": [
-      { "type": "table", "columns": ["Tema", "Padrão proposto", "Prazo"], "highlightColumn": 1, "rows": [
-        ["Logs", "Formato estruturado, com identificador de requisição", "Fevereiro"],
-        ["Métricas", "Quatro sinais básicos por serviço", "Março"],
-        ["Alertas", "Canal único, com responsável definido", "Março"]
-      ] },
-      { "type": "callout", "label": "Próximo passo", "text": "escolher dois serviços para o piloto na reunião de planejamento." }
-    ] }
+    {
+      "heading": "Resumo",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cada pessoa do time faz o café de um jeito. O resultado varia de água suja a combustível de foguete. A proposta é adotar uma receita única e aplicá-la de forma gradual."
+        },
+        {
+          "type": "note",
+          "text": "Este documento é um exemplo de brincadeira. Nenhum número, pessoa ou squad aqui é real."
+        }
+      ]
+    },
+    {
+      "heading": "Situação atual",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "14",
+              "label": "pessoas fazendo café"
+            },
+            {
+              "value": "14",
+              "label": "receitas diferentes"
+            },
+            {
+              "value": "1",
+              "label": "garrafa térmica sobrevivente"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ninguém sabe quantas colheres de pó vão na garrafa.",
+            "O café da tarde é sempre mais forte que o da manhã, sem explicação.",
+            "Existe uma disputa antiga entre coado e prensa francesa."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Proposta",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tema",
+            "Padrão proposto",
+            "Prazo"
+          ],
+          "highlightColumn": 1,
+          "rows": [
+            [
+              "Pó",
+              "Três colheres por garrafa, sem inventar moda",
+              "Fevereiro"
+            ],
+            [
+              "Água",
+              "Quente, mas não fervendo de raiva",
+              "Março"
+            ],
+            [
+              "Açúcar",
+              "Cada um adoça o seu, em paz",
+              "Março"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Próximo passo",
+          "text": "escolher duas pessoas corajosas para o piloto na próxima reunião."
+        }
+      ]
+    }
   ]
 }

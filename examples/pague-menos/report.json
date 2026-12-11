@@ -1,71 +1,163 @@
 {
   "mode": "pague-menos",
-  "kicker": "Relatório de apoio à decisão",
-  "title": "Programa Loja Sem Desperdício",
-  "subtitle": "Resultados do piloto e proposta de expansão",
-  "author": "Ana Souza",
-  "team": "Operações de Loja",
+  "kicker": "Relatório fictício de apoio à decisão",
+  "title": "Operação Carrinho Reto",
+  "subtitle": "Exemplo fictício: o fim do carrinho que puxa para a esquerda",
+  "author": "Fulano de Tal",
+  "team": "Departamento de Rodinhas",
   "date": "2026-12-09",
   "classification": "internal",
-  "audience": "Diretoria",
-  "summary": { "label": "Decisão pedida", "text": "aprovar a expansão do programa para toda a rede em três ondas, a partir de fevereiro de 2027." },
+  "audience": "Comitê do Carrinho",
+  "summary": {
+    "label": "Decisão pedida",
+    "text": "aprovar a compra de uma chave de fenda por loja para endireitar todos os carrinhos."
+  },
   "sections": [
     {
       "heading": "Resumo executivo",
       "blocks": [
-        { "type": "p", "text": "**Recomendação:** expandir o programa Loja Sem Desperdício para todas as lojas da rede ao longo de 2027." },
-        { "type": "numbered", "items": [
-          "**O problema é conhecido.** Frutas, legumes e padaria concentram a maior parte da perda, e a remarcação de preço depende da percepção de cada encarregado.",
-          "**O piloto funcionou.** Quatro lojas testaram a remarcação guiada por validade durante doze semanas, com queda consistente da perda.",
-          "**A expansão é simples.** O processo usa o coletor que a loja já tem, e a implantação leva duas semanas por loja."
-        ] },
-        { "type": "note", "text": "Todos os números deste documento são fictícios e servem apenas para demonstrar o template." }
+        {
+          "type": "p",
+          "text": "**Recomendação:** endireitar todos os carrinhos da rede até o fim de 2027."
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "**O problema é universal.** O cliente escolhe um carrinho entre cem e pega justamente o que tem a rodinha rebelde.",
+            "**O piloto funcionou.** Em quatro lojas imaginárias, os carrinhos passaram a andar em linha reta.",
+            "**A solução é simples.** Uma chave de fenda, um pouco de óleo e uma conversa séria com a rodinha."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Este documento é um exemplo de brincadeira. Nenhum número, pessoa ou departamento aqui é real."
+        }
       ]
     },
     {
       "heading": "O que o piloto mostrou",
       "blocks": [
-        { "type": "p", "text": "O piloto aconteceu em quatro lojas de portes e cidades diferentes, durante doze semanas seguidas." },
-        { "type": "stats", "items": [
-          { "value": "-18%", "label": "de perda em perecíveis nas lojas do piloto" },
-          { "value": "4 lojas", "label": "participantes do teste" },
-          { "value": "12 semanas", "label": "de operação contínua" }
-        ] },
-        { "type": "subheading", "text": "Resultado por categoria" },
-        { "type": "table", "columns": ["Categoria", "Antes do piloto", "Durante o piloto", "Variação"], "highlightColumn": 3, "rows": [
-          ["Frutas e legumes", "6,1% de perda", "4,9% de perda", "-1,2 p.p."],
-          ["Padaria", "8,4% de perda", "6,8% de perda", "-1,6 p.p."],
-          ["Frios e laticínios", "3,2% de perda", "2,7% de perda", "-0,5 p.p."]
-        ], "caption": "Perda sobre a venda da categoria. Dados fictícios." },
-        { "type": "callout", "label": "Leitura", "text": "a padaria teve o maior ganho, porque a remarcação passou a acontecer no mesmo dia." }
+        {
+          "type": "p",
+          "text": "O piloto durou doze semanas e consistiu, basicamente, em empurrar carrinhos e observar para onde eles iam."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "-97%",
+              "label": "de clientes andando em círculos"
+            },
+            {
+              "value": "4 lojas",
+              "label": "imaginárias no teste"
+            },
+            {
+              "value": "1 chave",
+              "label": "de fenda, e ainda sobrou"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Resultado por tipo de carrinho"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tipo de carrinho",
+            "Antes",
+            "Depois",
+            "Humor do cliente"
+          ],
+          "highlightColumn": 3,
+          "rows": [
+            [
+              "Carrinho grande",
+              "Puxava para a esquerda",
+              "Anda reto",
+              "Radiante"
+            ],
+            [
+              "Carrinho pequeno",
+              "Rangia em dó maior",
+              "Silencioso",
+              "Aliviado"
+            ],
+            [
+              "Cestinha",
+              "Não tem rodinha",
+              "Continua sem rodinha",
+              "Indiferente"
+            ]
+          ],
+          "caption": "Fonte: observação de carrinhos que não existem."
+        },
+        {
+          "type": "callout",
+          "label": "Leitura",
+          "text": "a cestinha não melhorou, mas também nunca reclamou."
+        }
       ]
     },
     {
-      "heading": "Como funciona na loja",
+      "heading": "Como funciona o conserto",
       "blocks": [
-        { "type": "p", "text": "O processo cabe em quatro passos diários e leva cerca de vinte minutos por seção." },
-        { "type": "numbered", "items": [
-          "**Leitura:** o repositor lê a validade dos itens da seção no coletor.",
-          "**Lista:** o sistema gera a lista de remarcação do dia.",
-          "**Remarcação:** a etiqueta de preço reduzido é impressa e aplicada.",
-          "**Acompanhamento:** o gerente vê a perda da semana por seção."
-        ] }
+        {
+          "type": "p",
+          "text": "O conserto cabe em quatro passos e leva o tempo de um cafezinho."
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "**Identificar:** achar o carrinho que está fugindo sozinho.",
+            "**Conversar:** explicar à rodinha, com calma, o que se espera dela.",
+            "**Apertar:** usar a chave de fenda. É aqui que a mágica acontece.",
+            "**Testar:** dar uma volta de honra pelo corredor central."
+          ]
+        }
       ]
     },
     {
       "heading": "Plano de expansão",
       "blocks": [
-        { "type": "table", "columns": ["Onda", "Período", "Lojas"], "rows": [
-          ["Onda 1", "Fevereiro a abril", "Dez lojas de maior volume"],
-          ["Onda 2", "Maio a julho", "Doze lojas"],
-          ["Onda 3", "Agosto a outubro", "Lojas restantes"]
-        ] },
-        { "type": "subheading", "text": "Riscos e mitigação" },
-        { "type": "bullets", "items": [
-          "**Adesão da loja:** treinamento presencial e acompanhamento nas quatro primeiras semanas.",
-          "**Qualidade do cadastro:** revisão das validades de cadastro antes de cada onda.",
-          "**Disponibilidade de coletores:** levantamento por loja antes do início da implantação."
-        ] }
+        {
+          "type": "table",
+          "columns": [
+            "Onda",
+            "Carrinhos",
+            "Dificuldade"
+          ],
+          "rows": [
+            [
+              "Onda 1",
+              "Os que rangem",
+              "Baixa"
+            ],
+            [
+              "Onda 2",
+              "Os que puxam para a esquerda",
+              "Média"
+            ],
+            [
+              "Onda 3",
+              "Aquele que todo mundo evita",
+              "Lendária"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Riscos e mitigação"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "**A rodinha pode recair:** sessões de reforço a cada seis meses.",
+            "**A chave de fenda pode sumir:** será amarrada com barbante.",
+            "**O carrinho pode gostar de andar reto demais:** ensinaremos as curvas depois."
+          ]
+        }
       ]
     }
   ]

@@ -1,44 +1,102 @@
 {
   "mode": "partner",
-  "title": "Proposta de parceria comercial 2027",
-  "subtitle": "Linha de bebidas naturais",
-  "author": "Daniel Rocha",
-  "team": "Gerência de Contas",
+  "title": "Proposta de parceria intergaláctica",
+  "subtitle": "Exemplo fictício: linha de pamonhas sabor arco-íris",
+  "author": "Zé das Couves",
+  "team": "Diretoria de Pamonhas",
   "date": "2026-12-09",
   "classification": "confidential",
-  "partner": { "name": "Fornecedor Exemplo Ltda.", "primaryColor": "#0B5FA5" },
+  "partner": {
+    "name": "Pamonhas Intergalácticas Ltda.",
+    "primaryColor": "#0B5FA5"
+  },
   "slides": [
-    { "type": "agenda", "items": ["Quem somos", "Proposta para 2027", "Condições comerciais", "Próximos passos"] },
+    {
+      "type": "agenda",
+      "items": [
+        "Quem somos (ninguém, é um exemplo)",
+        "Proposta para 2027",
+        "Condições comerciais",
+        "Próximos passos"
+      ]
+    },
     {
       "type": "cards",
-      "title": "Três motivos para ampliar a parceria",
+      "title": "Três motivos para vender pamonha de outro planeta",
       "cards": [
-        { "title": "Categoria em crescimento", "text": "A procura por bebidas naturais cresce entre os clientes de supermercado." },
-        { "title": "Abastecimento regional", "text": "Nossa fábrica atende o interior de São Paulo com entregas semanais." },
-        { "title": "Apoio no ponto de venda", "text": "Oferecemos material de exposição e promotores nas lojas participantes." }
+        {
+          "title": "Sabor inédito",
+          "text": "Arco-íris, trovão e pôr do sol. Nenhum cliente provou, porque não existem."
+        },
+        {
+          "title": "Entrega pontual",
+          "text": "Nosso disco voador imaginário entrega toda terça-feira, se não chover meteoro."
+        },
+        {
+          "title": "Apoio na loja",
+          "text": "Enviamos um promotor fantasiado de espiga de milho, com muito entusiasmo."
+        }
       ],
-      "source": "Dados fictícios, usados apenas para demonstrar o template."
+      "source": "Exemplo fictício e de brincadeira. Nenhum dado é real."
     },
     {
       "type": "table",
       "title": "Proposta de sortimento para o Pague Menos",
-      "columns": ["Produto", "Embalagem", "Entrega", "Ação de lançamento"],
+      "columns": [
+        "Produto",
+        "Embalagem",
+        "Entrega",
+        "Ação de lançamento"
+      ],
       "rows": [
-        ["Suco integral de laranja", "1 litro", "Semanal", "Degustação em loja"],
-        ["Suco integral de uva", "1 litro", "Semanal", "Degustação em loja"],
-        ["Água de coco", "330 ml", "Quinzenal", "Ponto extra"]
+        [
+          "Pamonha arco-íris",
+          "Palha colorida",
+          "Via disco voador",
+          "Degustação com óculos escuros"
+        ],
+        [
+          "Pamonha de trovão",
+          "Palha reforçada",
+          "Em dia de chuva",
+          "Degustação barulhenta"
+        ],
+        [
+          "Curau lunar",
+          "Pote que flutua",
+          "Só na lua cheia",
+          "Ponto extra perto do teto"
+        ]
       ]
     },
     {
       "type": "flow",
       "title": "Próximos passos",
       "steps": [
-        { "title": "Análise", "text": "Avaliação da proposta pela equipe comercial." },
-        { "title": "Negociação", "text": "Definição de sortimento e condições." },
-        { "title": "Cadastro", "text": "Cadastro dos itens e do calendário." },
-        { "title": "Lançamento", "text": "Início das entregas e das ações em loja.", "highlight": true }
+        {
+          "title": "Análise",
+          "text": "A equipe comercial ri da proposta."
+        },
+        {
+          "title": "Negociação",
+          "text": "Discussão séria sobre o preço da palha colorida."
+        },
+        {
+          "title": "Cadastro",
+          "text": "Cadastro do disco voador como veículo de entrega."
+        },
+        {
+          "title": "Lançamento",
+          "text": "Primeira pamonha arco-íris na gôndola.",
+          "highlight": true
+        }
       ]
     },
-    { "type": "closing", "title": "Obrigado", "message": "Ficamos à disposição da equipe do Supermercados Pague Menos para detalhar a proposta.", "contact": "daniel.rocha@fornecedorexemplo.com.br" }
+    {
+      "type": "closing",
+      "title": "Obrigado",
+      "message": "Ficamos à disposição da equipe do Supermercados Pague Menos, em qualquer planeta.",
+      "contact": "ze@pamonhasintergalacticas.exemplo"
+    }
   ]
 }
